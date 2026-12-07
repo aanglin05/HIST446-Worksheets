@@ -1,7 +1,7 @@
 ---
 title: "In-Class Exercise 5, Part 2: Topic Modeling *The American City*"
 subtitle: "A first topic model in R"
-author: ""
+author: "Asante Anglin"
 date: ""
 format:
   html:
@@ -83,7 +83,7 @@ nrow(tokens)
 
 **Q1. Discuss with your pair or group:** How many words does R count in the corpus? Compare that with the total Voyant gave you in Part 1 of `E5-TextAnalysis.qmd`. If the numbers differ, why might two programs count the "same" words differently?
 
-> 
+> The seem to count about 1463997. They would seem to both count the same amount.
 
 ------------------------------------------------------------------------
 
@@ -108,7 +108,7 @@ chunk_info
 
 **Q2. Discuss with your pair or group:** How many documents do we have now? What do we gain from chunking, and what might we lose?
 
-> 
+> We have 1,476 documents. When we chunk this allows for us to group them together, while also allowing us to identify specific topics. We could lose some column headers or context because it can become split.
 
 ------------------------------------------------------------------------
 
@@ -136,7 +136,7 @@ words %>% count(word, sort = TRUE)
 
 **Q3. Discuss with your pair or group:** Look at the 50 most frequent words above. Which junk tokens from Voyant (Part 3 of `E5-TextAnalysis.qmd`) and which others you see now would you add to `my_stopwords`? Is there a reason you can think of to remove any real words from this corpus? Which ones and why?
 
-> 
+> I would remove some lingering words, like con, tion, and ment and maybe some of the more frequent words like American and York. This could help minimize the content for more specific structures.
 
 ------------------------------------------------------------------------
 
@@ -159,7 +159,7 @@ dtm
 
 **Q4. Discuss with your pair or group:** How many documents and how many different words (terms) are in the matrix? The output says most cells are empty (that's what **sparsity** means). Why would most words be missing from most 1,000-word chunks?
 
-> 
+> There are 1476 and 4368 in the matrix. They would be missing because in only contains a portion of the full word. 
 
 ------------------------------------------------------------------------
 

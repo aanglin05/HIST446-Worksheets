@@ -1,8 +1,8 @@
 ---
 title: "Exercise 8: Final Project Lab"
 subtitle: "Exploring your own project data with this semester's methods"
-author: ""
-date: ""
+author: "Asante Anglin"
+date: "11-16-26"
 format:
   html:
     theme: cosmo
@@ -58,7 +58,6 @@ Every package below was installed for an earlier exercise. If R says it can't fi
 # Chunk 1
 library(tidyverse)
 library(tidytext)   # unnest_tokens(), stop_words, bind_tf_idf()
-
 dir.create("output/exercise8", recursive = TRUE, showWarnings = FALSE)
 ```
 
@@ -70,11 +69,11 @@ dir.create("output/exercise8", recursive = TRUE, showWarnings = FALSE)
 
 1. What is your research question, as it stands today?
 
->
+> How did runaway advertisements between 1820 and 1850 use negative language to portray enslaved men and women described as black or white Passing? 
 
 2. What is your main source, and where did your data come from?
 
->
+> My source for this comes from runaway slaves advertisements
 
 3. What is **one row** of your data: a person, a document, a page, an article, an event, a place?
 
@@ -109,19 +108,19 @@ These are the only lines you need to change for Parts 1–3. `my_folder` is your
 
 ```{r}
 # Chunk 2
-my_folder <- "data/REPLACE-ME"        # your folder: "data/" and your last name, e.g. "data/anglin"
-my_file   <- "REPLACE-ME.csv"         # your file in that folder, e.g. "sc-ads.csv": a .csv or .xlsx file, a folder of .txt files, or an IPUMS .xml codebook
+my_folder <- "data/anglin.csv"        # your folder: "data/" and your last name, e.g. "data/anglin"
+my_file   <- "sc-ads.csv"         # your file in that folder, e.g. "sc-ads.csv": a .csv or .xlsx file, a folder of .txt files, or an IPUMS .xml codebook
 my_data_path <- file.path(my_folder, my_file)
 
-category_column <- "REPLACE-ME"   # a column of categories (a type, a newspaper, a state, an occupation)
-date_column     <- "REPLACE-ME"   # a column with dates or years
-number_column   <- "REPLACE-ME"   # a column of numbers (an age, a price, a count)
+category_column <- "newspapaer"   # a column of categories (a type, a newspaper, a state, an occupation)
+date_column     <- "1829"   # a column with dates or years
+number_column   <- "1830"   # a column of numbers (an age, a price, a count)
 
 # TRUE/FALSE switches the chunks below use to decide whether to run
 has_data     <- file.exists(my_data_path) || dir.exists(my_data_path)
-has_category <- has_data && category_column != "REPLACE-ME"
-has_date     <- has_data && date_column != "REPLACE-ME"
-has_number   <- has_data && number_column != "REPLACE-ME"
+has_category <- has_data && category_column != "newspaper"
+has_date     <- has_data && date_column != "1829"
+has_number   <- has_data && number_column != "1830"
 
 has_data
 ```

@@ -1,7 +1,7 @@
 ---
 title: "In-Class Exercise 5: Distant Reading *The American City*"
 subtitle: "Text analysis in Voyant Tools"
-author: ""
+author: "Asante Anglin"
 date: ""
 format:
   html:
@@ -42,7 +42,7 @@ If you can't find any of the tools mentioned below, hover over the grey header o
 
 4.  **Save your corpus.** Click the **Export** icon (a diskette) in the blue bar at the very top and copy the link. Then select **an HTML snippet for embedding this view in another web page**. That URL reopens this exact corpus later, so you don't have to upload it again. Copy the URL that starts after **src =**. Paste it here:
 
-> 
+> https://voyant-tools.org/?corpus=86a7f76f420284ff03d5128faa92257a&utm_source
 
 ::: callout-warning
 ## Keep in mind:
@@ -62,13 +62,13 @@ Open the **Documents** tab (bottom left).
 
 1.  What counts as a document in this corpus, and how many are there? Who made this decision?
 
-> 
+> What counts as a document is one full date range.I believe there are 24 documents. I believe the system breaks it into sections, so in theory this system does.
 
 Now open **Summary** (same panel).
 
 2.  How many words and how many unique words does the corpus have? Which document is the longest and which the shortest?
 
-> 
+> These are the most frequent words city (10938); new (4776); american (4429); street (3324); water (3304). The longest document is June 1916. Shortest document is July 1915.
 
 ------------------------------------------------------------------------
 
@@ -80,7 +80,7 @@ Look at **Cirrus**, then switch to the **Terms** tab (same panel) to see the sam
 
 3.  What are the five most frequent words? What does that tell you about the contents of the magazine?
 
-> 
+>  The most frequent words city (10938); new (4776); american (4429); street (3324); water (3304)
 
 ------------------------------------------------------------------------
 

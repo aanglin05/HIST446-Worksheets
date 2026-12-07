@@ -1,7 +1,7 @@
 ---
 title: "Exercise 6: Places in Text, Places on a Map"
 subtitle: "Named entity recognition and geocoding in R"
-author: ""
+author: "Asante Anglin"
 date: ""
 format:
   html:
@@ -111,7 +111,7 @@ paragraphs %>%
 
 **Q1.** Find two place names in the paragraphs you read, and one place where the OCR split a name. Then explain in your own words why we kept the capital letters this time, when we removed them for topic modeling in Exercise 5.
 
-> 
+> We kept these in because it would best help dychiper the NER model. We wanted different forms of the model connected together just with different clues. 
 
 ------------------------------------------------------------------------
 
@@ -166,7 +166,7 @@ Scroll through `tagged_example`. Notice that the model returns **one row per wor
 
 **Q2.** This model also uses the **B-/I-/O** code that we've seen in class on Monday (10/26). What do `B-LOC` and `I-LOC` mean? What is the `O` code used for?
 
-> 
+>The B-LOC is the beginnig and I-LOC is the continuation of the that object.  
 
 One word per row isn't what we want because examples like "New" and "York" should be a single place. The function below walks down the rows and glues each `B-` word to the `I-` words that follow it:
 
